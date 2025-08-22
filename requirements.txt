@@ -1,0 +1,7 @@
+torch
+pandas
+matplotlib
+fastapi
+numpy
+PyPDF2
+tiktoken
