@@ -1,14 +1,14 @@
 from PyPDF2 import PdfReader
 import tiktoken
 
-FILE_PATH = "books/the-time-machine-h-g-wells.pdf"
+FILE_PATH = "books/the-three-musketeers-alejandro-dumas.pdf"
 reader = PdfReader(FILE_PATH)
 
 text =""
 for page in reader.pages:
     text+=page.extract_text()
 
-with open("data2.txt","w",encoding='utf-8') as f:
+with open("data4.txt","w",encoding='utf-8') as f:
     f.write(text)
 
 tokenizer = tiktoken.get_encoding('gpt2')
